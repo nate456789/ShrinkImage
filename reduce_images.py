@@ -2,7 +2,7 @@ import os
 import glob
 from PIL import Image
 
-def reduce_image_size(input_image_path, output_image_path, target_size_mb=5):
+def reduce_image_size(input_image_path, output_image_path, target_size_mb=3):
     """
     Reduces an image's file size to be just under a target size in megabytes.
     """
